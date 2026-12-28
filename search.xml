@@ -4,6 +4,19 @@
   
     
     <entry>
+      <title>kubelet 设定 Node 驱逐参数</title>
+      <link href="/2026/kubelet-sets-node-eviction-parameters-1fecfb/"/>
+      <url>/2026/kubelet-sets-node-eviction-parameters-1fecfb/</url>
+      
+        <content type="html"><![CDATA[<figure class="highlight bash"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment"># 硬驱</span></span><br><span class="line">“eviction-hard<span class="string">":"</span>nodefs.available&lt;5%,imagefs.available&lt;5%<span class="string">",</span></span><br><span class="line"><span class="string"></span></span><br><span class="line"><span class="string"># 软驱</span></span><br><span class="line"><span class="string">"</span>eviction-soft<span class="string">": "</span>nodefs.available&lt;10%,imagefs.available&lt;10%<span class="string">",</span></span><br><span class="line"><span class="string"></span></span><br><span class="line"><span class="string"># 软驱等待时间</span></span><br><span class="line"><span class="string">"</span>eviction-soft-grace-period<span class="string">": "</span>nodefs.available=10m,imagefs.available=10m<span class="string">"</span></span><br></pre></td></tr></tbody></table></figure><p>‍</p>]]></content>
+      
+      
+      
+    </entry>
+    
+    
+    
+    <entry>
       <title>群晖 7.2+ 为 ContainerManager (Docker) 设置代理</title>
       <link href="/2025/synology-72-sets-proxy-for-containermanager-docker-2uyjhg/"/>
       <url>/2025/synology-72-sets-proxy-for-containermanager-docker-2uyjhg/</url>
