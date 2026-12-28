@@ -4,6 +4,19 @@
   
     
     <entry>
+      <title>群晖 7.2+ 为 ContainerManager (Docker) 设置代理</title>
+      <link href="/2025/synology-72-sets-proxy-for-containermanager-docker-2uyjhg/"/>
+      <url>/2025/synology-72-sets-proxy-for-containermanager-docker-2uyjhg/</url>
+      
+        <content type="html"><![CDATA[<figure class="highlight bash"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><span class="line">vi /usr/local/lib/systemd/system/pkg-ContainerManager-dockerd.service</span><br><span class="line"></span><br><span class="line">[Service]</span><br><span class="line">Environment=<span class="string">"HTTP_PROXY=http://192.168.50.50:1081"</span></span><br><span class="line">Environment=<span class="string">"HTTPS_PROXY=http://192.168.50.50:1081"</span></span><br><span class="line">Environment=<span class="string">"NO_PROXY=localhost,127.0.0.0/8,192.168.0.0/16,172.16.0.0/12,10.0.0.0/8"</span></span><br><span class="line"></span><br><span class="line">synosystemctl restart pkgctl-ContainerManager.service</span><br></pre></td></tr></tbody></table></figure><p>参考：<a href="https://v2ex.com/t/1048790">https://v2ex.com/t/1048790</a></p><p>‍</p>]]></content>
+      
+      
+      
+    </entry>
+    
+    
+    
+    <entry>
       <title>keepalived 源码编译安装</title>
       <link href="/2025/keepalived-source-code-compilation-and-installation-icjx4/"/>
       <url>/2025/keepalived-source-code-compilation-and-installation-icjx4/</url>

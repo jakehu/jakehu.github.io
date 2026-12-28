@@ -189,7 +189,7 @@ var _hmt = _hmt || [];
   <nav class="site-state">
       <div class="site-state-item site-state-posts">
         <a href="/archives/">
-          <span class="site-state-item-count">171</span>
+          <span class="site-state-item-count">172</span>
           <span class="site-state-item-name">日志</span>
         </a>
       </div>
@@ -246,6 +246,101 @@ var _hmt = _hmt || [];
     </div>
 
     <div class="main-inner index posts-expand">
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://www.jakehu.me/2023/mac-http-proxy/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/images/avatar.png">
+      <meta itemprop="name" content="jakehu">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="晨曦's Blog">
+      <meta itemprop="description" content="提笔为青春，人生正当时">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | 晨曦's Blog">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/2023/mac-http-proxy/" class="post-title-link" itemprop="url">Mac 下终端中使用 Http 代理</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+
+      <time title="创建时间：2023-03-09 15:49:00" itemprop="dateCreated datePublished" datetime="2023-03-09T15:49:00+00:00">2023-03-09</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-folder"></i>
+      </span>
+      <span class="post-meta-item-text">分类于</span>
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/%E6%8A%80%E6%9C%AF%E6%B8%A3/" itemprop="url" rel="index"><span itemprop="name">技术渣</span></a>
+        </span>
+    </span>
+
+  
+    <span class="post-meta-break"></span>
+    <span class="post-meta-item" title="本文字数">
+      <span class="post-meta-item-icon">
+        <i class="far fa-file-lines"></i>
+      </span>
+      <span class="post-meta-item-text">本文字数：</span>
+      <span>51</span>
+    </span>
+    <span class="post-meta-item" title="阅读时长">
+      <span class="post-meta-item-icon">
+        <i class="far fa-clock"></i>
+      </span>
+      <span class="post-meta-item-text">阅读时长 &asymp;</span>
+      <span>1 分钟</span>
+    </span>
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <h4 id="前记"><a href="#前记" class="headerlink" title="前记"></a>前记</h4><p>想在<code>Mac</code>中优雅的开启和关闭<code>http_proxy</code></p>
+<h4 id="实现"><a href="#实现" class="headerlink" title="实现"></a>实现</h4><p>在<code>~/.zshrc</code>中加入以下函数</p>
+<figure class="highlight sh"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment"># on proxy</span></span><br><span class="line">func <span class="function"><span class="title">onproxy</span></span> () {</span><br><span class="line">  <span class="built_in">export</span> http_proxy=<span class="string">"http://127.0.0.1:1080"</span></span><br><span class="line">  <span class="built_in">export</span> https_proxy=<span class="string">"http://127.0.0.1:1080"</span></span><br><span class="line">  <span class="built_in">echo</span> <span class="string">"Proxy ON"</span></span><br><span class="line">}</span><br><span class="line"></span><br><span class="line"><span class="comment"># off proxy</span></span><br><span class="line">func <span class="function"><span class="title">offproxy</span></span> () {</span><br><span class="line">  <span class="built_in">unset</span> http_proxy</span><br><span class="line">  <span class="built_in">unset</span> https_proxy</span><br><span class="line">  <span class="built_in">echo</span> <span class="string">"Proxy OFF"</span></span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
+<h4 id="使用"><a href="#使用" class="headerlink" title="使用"></a>使用</h4><figure class="highlight plaintext"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">&gt; onproxy</span><br><span class="line">Proxy ON</span><br></pre></td></tr></tbody></table></figure>
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
 
     
 
@@ -1136,104 +1231,6 @@ var _hmt = _hmt || [];
 <p><a target="_blank" rel="noopener" href="https://book.kubebuilder.io/quick-start.html">kubebuilder 文档</a></p>
 <p>题外话：<code>make</code>下载失败的时候请走代理</p>
 <figure class="highlight sh"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">export</span> http_proxy=<span class="string">"127.0.0.1:10809"</span></span><br><span class="line"><span class="built_in">export</span> https_proxy=<span class="string">"127.0.0.1:10809"</span></span><br></pre></td></tr></tbody></table></figure>
-      
-    </div>
-
-    
-    
-    
-
-    <footer class="post-footer">
-        <div class="post-eof"></div>
-      
-    </footer>
-  </article>
-</div>
-
-
-
-
-    
-
-
-<div class="post-block">
-  
-  
-
-  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
-    <link itemprop="mainEntityOfPage" href="https://www.jakehu.me/2022/Django-Sql-Q/">
-
-    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
-      <meta itemprop="image" content="/images/avatar.png">
-      <meta itemprop="name" content="jakehu">
-    </span>
-
-    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="晨曦's Blog">
-      <meta itemprop="description" content="提笔为青春，人生正当时">
-    </span>
-
-    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
-      <meta itemprop="name" content=" | 晨曦's Blog">
-      <meta itemprop="description" content="">
-    </span>
-      <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
-          <a href="/2022/Django-Sql-Q/" class="post-title-link" itemprop="url">Django 通过 Q 对象动态构建查询语句</a>
-        </h2>
-
-        <div class="post-meta-container">
-          <div class="post-meta">
-    <span class="post-meta-item">
-      <span class="post-meta-item-icon">
-        <i class="far fa-calendar"></i>
-      </span>
-      <span class="post-meta-item-text">发表于</span>
-
-      <time title="创建时间：2022-07-01 10:53:00" itemprop="dateCreated datePublished" datetime="2022-07-01T10:53:00+00:00">2022-07-01</time>
-    </span>
-    <span class="post-meta-item">
-      <span class="post-meta-item-icon">
-        <i class="far fa-folder"></i>
-      </span>
-      <span class="post-meta-item-text">分类于</span>
-        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
-          <a href="/categories/%E6%8A%80%E6%9C%AF%E6%B8%A3/" itemprop="url" rel="index"><span itemprop="name">技术渣</span></a>
-        </span>
-    </span>
-
-  
-    <span class="post-meta-break"></span>
-    <span class="post-meta-item" title="本文字数">
-      <span class="post-meta-item-icon">
-        <i class="far fa-file-lines"></i>
-      </span>
-      <span class="post-meta-item-text">本文字数：</span>
-      <span>142</span>
-    </span>
-    <span class="post-meta-item" title="阅读时长">
-      <span class="post-meta-item-icon">
-        <i class="far fa-clock"></i>
-      </span>
-      <span class="post-meta-item-text">阅读时长 &asymp;</span>
-      <span>1 分钟</span>
-    </span>
-</div>
-
-        </div>
-      </header>
-
-    
-    
-    
-    <div class="post-body" itemprop="articleBody">
-          <h3 id="需求"><a href="#需求" class="headerlink" title="需求"></a>需求</h3><p>需要构建的<code>SQL</code>条件如下:</p>
-<figure class="highlight sql"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">where</span> field1 <span class="keyword">in</span> (<span class="number">1</span>,<span class="number">2</span>) <span class="keyword">and</span> field2 <span class="keyword">not</span> <span class="keyword">in</span> (<span class="number">1</span>,<span class="number">3</span>) <span class="keyword">and</span> (field3 <span class="keyword">like</span> "%test%" <span class="keyword">or</span> field4 <span class="keyword">like</span> "%test%")</span><br></pre></td></tr></tbody></table></figure>
-<h3 id="非动态"><a href="#非动态" class="headerlink" title="非动态"></a>非动态</h3><p>如果是非动态其实还是比较好实现的</p>
-<figure class="highlight python"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">where = Q(field1__in=(<span class="number">1</span>,<span class="number">2</span>)) &amp; ~Q(field2__in=(<span class="number">1</span>,<span class="number">3</span>)) &amp; (Q(field3__icontains=<span class="string">"test"</span>) | Q(field4__icontains=<span class="string">"test"</span>))</span><br><span class="line">MyObject.<span class="property">objects</span>.<span class="title function_ invoke__">filter</span>(where)</span><br></pre></td></tr></tbody></table></figure>
-<h3 id="动态实现"><a href="#动态实现" class="headerlink" title="动态实现"></a>动态实现</h3><figure class="highlight python"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><span class="line">Q1 = Q()</span><br><span class="line"><span class="keyword">if</span> request.<span class="property">query_params</span>.<span class="title function_ invoke__">get</span>(<span class="string">"group_id"</span>) <span class="keyword">is</span> <span class="keyword">not</span> <span class="literal">None</span>:</span><br><span class="line">    Q1.<span class="title function_ invoke__">add</span>(Q(cid_id__in=[<span class="number">1</span>,<span class="number">2</span>]), Q.<span class="property">AND</span>) <span class="comment"># 1,2 is the group_id</span></span><br><span class="line">    Q1.<span class="title function_ invoke__">add</span>(~Q(id__in=[<span class="number">1</span>,<span class="number">2</span>]), Q.<span class="property">AND</span>)</span><br><span class="line">Q2 = Q()</span><br><span class="line"><span class="keyword">if</span> request.<span class="property">query_params</span>.<span class="title function_ invoke__">get</span>(<span class="string">"name"</span>) <span class="keyword">is</span> <span class="keyword">not</span> <span class="literal">None</span>:</span><br><span class="line">    Q2.<span class="title function_ invoke__">add</span>(Q(schema__icontains=request.<span class="property">query_params</span>.<span class="title function_ invoke__">get</span>(<span class="string">"name"</span>)), Q.<span class="property">OR</span>)</span><br><span class="line">    Q2.<span class="title function_ invoke__">add</span>(Q(cid__host__icontains=request.<span class="property">query_params</span>.<span class="title function_ invoke__">get</span>(<span class="string">"name"</span>)), Q.<span class="property">OR</span>)</span><br><span class="line">    Q2.<span class="title function_ invoke__">add</span>(Q(cid__env__name__icontains=request.<span class="property">query_params</span>.<span class="title function_ invoke__">get</span>(<span class="string">"name"</span>)), Q.<span class="property">OR</span>)</span><br><span class="line">MyObject.<span class="property">objects</span>.<span class="title function_ invoke__">filter</span>(Q1 &amp; Q2)</span><br></pre></td></tr></tbody></table></figure>
-<p>上面实现中<code>cid</code>为外键<code>cid_id</code>为外键表<code>id</code>字段，<code>cid__env__name</code>为<code>cid</code>外键表的外键表<code>env</code>的字段<code>name</code></p>
-
       
     </div>
 
